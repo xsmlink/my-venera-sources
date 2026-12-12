@@ -9,4 +9,4 @@ Xiang 的 Venera 合并漫画源列表。
 
 使用方法（Venera 来源库）：
 - 名称：任意，如“我的漫画源”
-- URL：https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/index.json
+- URL：https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/index.json
