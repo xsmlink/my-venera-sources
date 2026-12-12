@@ -60,10 +60,10 @@ class Manhua18 extends ComicSource {
     name = "MANHUA18";
     key = "manhua18";
 
-    version = "1.0.0";
+    version = "1.0.1";
     minAppVersion = "1.4.6";
 
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/manhua18.js";
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/manhua18.js";
 
     init() {}
 

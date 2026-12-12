@@ -102,9 +102,9 @@ function md5Hex(input) {
 class KaiManHua extends ComicSource {
     name = "全免漫画"
     key = "kaimanhua"
-    version = "1.0.0"
+    version = "1.0.1"
     minAppVersion = "1.6.0" // 需 Convert.decryptAesCbc（同 manwaba.js）
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/kaimanhua.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/kaimanhua.js"
 
     static apiBase = "https://api-cdn.kaimanhua.com"
     static clientParams = "client-type=android&productname=qmmh&client-channel=xiaomi&platformname=android&client-version=1.4.8"

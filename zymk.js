@@ -22,9 +22,9 @@
 class Zymk extends ComicSource {
     name = "知音漫客"
     key = "zymk"
-    version = "1.0.0"
+    version = "1.0.1"
     minAppVersion = "1.6.0"
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/zymk.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/zymk.js"
 
     static baseUrl = "https://m.zymk.cn"
     static userAgent = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0 Mobile Safari/537.36"

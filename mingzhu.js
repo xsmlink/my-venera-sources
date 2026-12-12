@@ -14,9 +14,9 @@
 class MingZhu extends ComicSource {
     name = "名著阅读"
     key = "mingzhu"
-    version = "1.0.0"
+    version = "1.0.1"
     minAppVersion = "1.4.0"
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/mingzhu.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/mingzhu.js"
 
     static apiBase = "https://api.520diandu.com"
     static userAgent = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36"

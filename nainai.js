@@ -13,9 +13,9 @@
 class NaiNai extends ComicSource {
     name = "奈奈"
     key = "nainai"
-    version = "1.0.0"
+    version = "1.0.1"
     minAppVersion = "1.4.0"
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/nainai.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/nainai.js"
 
     static baseUrl = "https://www.nncos.com"
     static userAgent = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36"

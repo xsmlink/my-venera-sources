@@ -17,9 +17,9 @@
 class Mkzhan extends ComicSource {
     name = "漫客栈"
     key = "mkzhan"
-    version = "1.0.0"
+    version = "1.0.1"
     minAppVersion = "1.6.0"
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/mkzhan.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/mkzhan.js"
 
     static apiBase = "https://comic.mkzcdn.com"
     static userAgent = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/135.0 Mobile Safari/537.36"

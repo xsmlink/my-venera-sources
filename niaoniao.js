@@ -60,10 +60,10 @@ class Niaoniao extends ComicSource {
     name = "鸟鸟韩漫";
     key = "niaoniao";
 
-    version = "1.0.0";
+    version = "1.0.1";
     minAppVersion = "1.4.6";
 
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/niaoniao.js";
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/niaoniao.js";
 
     init() {}
 

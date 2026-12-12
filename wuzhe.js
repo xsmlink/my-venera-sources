@@ -4,6 +4,9 @@
  * 基于 Legado 规则：bookSource_瘦身版.json「无遮韩漫」(customOrder 320)，搜索 /search?keyword={key}，目录 #detail-list-select，图片 #cp_img img.lazy@data-original
  * 验证日期：2026-11-27（curl 实测：搜索“寄宿”返回 5 条；详情 /book/479 200；目录多话；章节页 /chapter/18238 内 59 张图，图 https://www.jjmhw13.one/static/upload/book/479/18238/471404.jpg 200；封面 200）
  * 注意：图片实际托管在 www.jjmhw13.one（data-original 绝对地址），不带 Referer 也能打开。
+ * 2026-12-04 v1.0.1 修复：.book-list / .manga-list-2 是 <ul> 容器本身，直接查它只会拿到第一本；
+ * 改查 ".book-list li" / ".manga-list-2 li"（与 Hentai-Park 版同款修复一致）。2026-12-04 当天实抓验证：
+ * 搜“寄宿”6 本、分类第 1 页 21 本。
  */
 
 /** @type {import('./_venera_.js')} */
@@ -74,10 +77,10 @@ class Wuzhe extends ComicSource {
     name = "无遮韩漫";
     key = "wuzhe";
 
-    version = "1.0.0";
+    version = "1.0.2";
     minAppVersion = "1.4.6";
 
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/wuzhe.js";
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/wuzhe.js";
 
     init() {}
 
@@ -98,7 +101,7 @@ class Wuzhe extends ComicSource {
                 const html = await this.getHtml(url);
                 const doc = new HtmlDocument(html);
                 const comics = [];
-                doc.querySelectorAll(".manga-list-2").forEach((card) => {
+                doc.querySelectorAll(".manga-list-2 li").forEach((card) => {
                     const c = parseExploreCard(card);
                     if (c) comics.push(c);
                 });
@@ -130,7 +133,7 @@ class Wuzhe extends ComicSource {
             const html = await this.getHtml(url);
             const doc = new HtmlDocument(html);
             const comics = [];
-            doc.querySelectorAll(".manga-list-2").forEach((card) => {
+            doc.querySelectorAll(".manga-list-2 li").forEach((card) => {
                 const c = parseExploreCard(card);
                 if (c) comics.push(c);
             });
@@ -151,7 +154,7 @@ class Wuzhe extends ComicSource {
             const html = await this.getHtml(url);
             const doc = new HtmlDocument(html);
             const comics = [];
-            doc.querySelectorAll(".book-list").forEach((card) => {
+            doc.querySelectorAll(".book-list li").forEach((card) => {
                 const c = parseSearchCard(card);
                 if (c) comics.push(c);
             });

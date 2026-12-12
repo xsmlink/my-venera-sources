@@ -13,9 +13,9 @@
 class SfacgManhua extends ComicSource {
     name = "SF漫画"
     key = "sfacg_manhua"
-    version = "1.0.1"
+    version = "1.0.2"
     minAppVersion = "1.6.0"
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/sfacg_manhua.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/sfacg_manhua.js"
 
     static baseUrl = "https://mm.sfacg.com"
     static searchBase = "https://s.sfacg.com"

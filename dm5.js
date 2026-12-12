@@ -1,4 +1,4 @@
-// PATCHED for 3176289965f-ai/my-venera-sources (2026-11-03): version 7.0.4, headers add Accept-Encoding: identity (fix Venera 'error decoding response body' on search). Upstream base: handahao666-boop/venera_comic_source dm5.js 7.0.3, otherwise unchanged.
+// PATCHED for xsmlink/my-venera-sources (2026-11-03): version 7.0.4, headers add Accept-Encoding: identity (fix Venera 'error decoding response body' on search). Upstream base: handahao666-boop/venera_comic_source dm5.js 7.0.3, otherwise unchanged.
 // 动漫屋 (m.dm5.com / www.dm5.com) Venera 漫画源
 // 版本: 7.0.3
 // v7.0.3 修复：部分漫画「下一章」跳成上一章。站点详情页章节列表顺序**因漫画而异**，

@@ -17,9 +17,9 @@
 class Xmanhua extends ComicSource {
     name = "xmanhua"
     key = "xmanhua"
-    version = "1.0.0"
+    version = "1.0.1"
     minAppVersion = "1.6.0"
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/xmanhua.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/xmanhua.js"
 
     static baseUrl = "https://www.xmanhua.com"
     static userAgent = "Mozilla/5.0 (Linux; Android 9; MIX 2 Build/PKQ1.190118.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/80.0.3987.99 Mobile Safari/537.36"

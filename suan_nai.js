@@ -19,9 +19,9 @@
 class SuanNai extends ComicSource {
     name = "酸奶漫画"
     key = "suan_nai"
-    version = "1.0.0"
+    version = "1.0.1"
     minAppVersion = "1.6.0"
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/suan_nai.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/suan_nai.js"
 
     static baseUrl = "https://m.1kkk.com"
     static userAgent = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0 Mobile Safari/537.36"

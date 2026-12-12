@@ -37,10 +37,10 @@ class Manwa extends ComicSource {
     name = "漫蛙";
     key = "manwa";
 
-    version = "1.0.0";
+    version = "1.0.1";
     minAppVersion = "1.4.6";
 
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/manwa.js";
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/manwa.js";
 
     init() {}
 

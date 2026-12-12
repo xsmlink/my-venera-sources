@@ -37,26 +37,6 @@ function __gmanhuaAtob(input) {
     return output;
 }
 
-class __gmanhuaTextDecoder {
-    decode(input) {
-        const bytes = input instanceof Uint8Array ? input : new Uint8Array(input);
-        let out = "";
-        for (let i = 0; i < bytes.length;) {
-            const b = bytes[i];
-            if (b < 0x80) { out += String.fromCharCode(b); i++; }
-            else if ((b & 0xe0) === 0xc0) { out += String.fromCharCode(((b & 0x1f) << 6) | (bytes[i + 1] & 0x3f)); i += 2; }
-            else if ((b & 0xf0) === 0xe0) { out += String.fromCharCode(((b & 0x0f) << 12) | ((bytes[i + 1] & 0x3f) << 6) | (bytes[i + 2] & 0x3f)); i += 3; }
-            else {
-                const cp = ((b & 0x07) << 18) | ((bytes[i + 1] & 0x3f) << 12) | ((bytes[i + 2] & 0x3f) << 6) | (bytes[i + 3] & 0x3f);
-                const s = cp - 0x10000;
-                out += String.fromCharCode(0xd800 + (s >> 10), 0xdc00 + (s & 0x3ff));
-                i += 4;
-            }
-        }
-        return out;
-    }
-}
-
 // ---------- 站方章节图片解码器（manhuafree.com/assets/runtime/chapter-decoder.js，2026-11-27 抓取，原样内嵌） ----------
 // 解码器会校验 window.location.hostname 须为站方域名（manhuafree.com / m.g-mh.org 等），
 // 因此用 new Function 注入一个伪造的 window；它只用到 window / atob / TextDecoder。
@@ -89,7 +69,7 @@ async function __gmanhuaDecodeImages(imagesStr, hostname) {
 }
 
 class GmanhuaSource extends ComicSource {
-    config = {"name":"G站漫画","baseUrl":"https://manhuafree.com","apiHost":"https://v2.apikk.top","key":"gmanhua","version":"1.0.0","updateUrl":"https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/gmanhua.js"};
+    config = {"name":"G站漫画","baseUrl":"https://manhuafree.com","apiHost":"https://v2.apikk.top","key":"gmanhua","version":"1.0.1","updateUrl":"https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/gmanhua.js"};
     name = this.config.name;
     key = this.config.key;
     version = this.config.version;
@@ -243,4 +223,26 @@ class GmanhuaSource extends ComicSource {
         onThumbnailLoad: url => ({ url, headers: { Referer: this.config.baseUrl + "/" } }),
         onImageLoad: url => ({ url, headers: { Referer: this.config.baseUrl + "/" } }),
     };
+}
+
+// 注意：Venera 解析器取文件里第一个以 `class ` 开头的行作为源类，
+// 辅助类必须放在主类之后，否则添加源会报 Invalid Content。
+class __gmanhuaTextDecoder {
+    decode(input) {
+        const bytes = input instanceof Uint8Array ? input : new Uint8Array(input);
+        let out = "";
+        for (let i = 0; i < bytes.length;) {
+            const b = bytes[i];
+            if (b < 0x80) { out += String.fromCharCode(b); i++; }
+            else if ((b & 0xe0) === 0xc0) { out += String.fromCharCode(((b & 0x1f) << 6) | (bytes[i + 1] & 0x3f)); i += 2; }
+            else if ((b & 0xf0) === 0xe0) { out += String.fromCharCode(((b & 0x0f) << 12) | ((bytes[i + 1] & 0x3f) << 6) | (bytes[i + 2] & 0x3f)); i += 3; }
+            else {
+                const cp = ((b & 0x07) << 18) | ((bytes[i + 1] & 0x3f) << 12) | ((bytes[i + 2] & 0x3f) << 6) | (bytes[i + 3] & 0x3f);
+                const s = cp - 0x10000;
+                out += String.fromCharCode(0xd800 + (s >> 10), 0xdc00 + (s & 0x3ff));
+                i += 4;
+            }
+        }
+        return out;
+    }
 }

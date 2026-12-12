@@ -21,9 +21,9 @@
 class Xuewai extends ComicSource {
     name = "学外漫画"
     key = "xuewai"
-    version = "1.0.0"
+    version = "1.0.1"
     minAppVersion = "1.6.0"
-    url = "https://cdn.jsdelivr.net/gh/3176289965f-ai/my-venera-sources@main/xuewai.js"
+    url = "https://cdn.jsdelivr.net/gh/xsmlink/my-venera-sources@main/xuewai.js"
 
     static baseUrl = "https://www.xwmanhua.com"
     static userAgent = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0 Mobile Safari/537.36"
